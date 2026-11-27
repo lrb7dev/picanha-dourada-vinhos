@@ -107,7 +107,7 @@ export const vinhos = [
     //codigo: "xxx",
     imagem: "/imgs/rose-d-anjou-2024.png",
     disponivel: true,
-    tipo: "Fino Rose Meio Seco", 
+    tipo: "Fino Rosé Meio Seco", 
     observacao:
       "Carnes brancas grelhadas, pescados e frutos do mar, cozinha tailandesa e queijo de cabra",
     uva: "Blend",
@@ -154,6 +154,33 @@ export const vinhos = [
     pais: "Chile",
   },
   {
+    id: 13,
+    nome: "Rendez-Vous Cinsault Rosé 2024",
+    //codigo: "xxx",
+    imagem: "imgs/rendez-vouz-rose.png",
+    disponivel: true,
+    tipo: "Fino Rosé Meio Seco", 
+    observacao:
+      "Perfil de sabor meio seco que possibilita a harmonização com entradas saladas pescados e pratos da culinária mexicana.",
+    uva: "Cinsault",
+    safra: "2024",
+    pais: "França",
+  },
+  {
+    id: 14,
+    nome: "Pata Negra Oro 2022",
+    //codigo: "xxx",
+    imagem: "imgs/pata-negra-oro.png",
+    disponivel: true,
+    tipo: "Fino Tinto Seco", 
+    observacao:
+      "Combina bem com carnes vermelhas grelhadas ou assadas, cordeiro, massas com molhos encorpados (como ragù ou cogumelos), embutidos, tapas e queijos curados.",
+    uva: "Tempranillo",
+    safra: "2022",
+    pais: "Espanha",
+  },
+  /*
+  {
     id: 0,
     nome: "xxx",
     //codigo: "xxx",
@@ -166,4 +193,5 @@ export const vinhos = [
     safra: "xxx",
     pais: "xxx",
   },
+  */
 ];
